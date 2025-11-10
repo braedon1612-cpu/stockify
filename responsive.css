@@ -1,0 +1,435 @@
+/* Responsive Design - Mobile First Approach */
+
+/* Tablet Landscape (1024px and below) */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .hero-section,
+  .shop-hero,
+  .cart-hero,
+  .checkout-hero,
+  .account-hero,
+  .admin-hero {
+    padding: 100px 30px;
+  }
+
+  .hero-section h1,
+  .shop-hero h1,
+  .cart-hero h1 {
+    font-size: 3rem;
+  }
+
+  .categories {
+    gap: 30px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+  }
+
+  .checkout-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Portrait (768px and below) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .navbar .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navbar .nav-links li a {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+
+  .hero-section,
+  .shop-hero,
+  .cart-hero,
+  .checkout-hero,
+  .account-hero,
+  .admin-hero {
+    padding: 70px 20px;
+  }
+
+  .hero-section h1,
+  .shop-hero h1,
+  .cart-hero h1,
+  .checkout-hero h1,
+  .account-hero h1,
+  .admin-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section p {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    padding: 12px 26px;
+    font-size: 0.95rem;
+  }
+
+  .categories-section,
+  .product-grid-section,
+  .cart-section,
+  .checkout-section,
+  .account-section,
+  .admin-section {
+    padding: 60px 20px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 35px;
+  }
+
+  .categories {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .category-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .product-card {
+    padding: 18px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+
+  .product-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .product-card .price {
+    font-size: 1.3rem;
+  }
+
+  .cart-table,
+  .checkout-table,
+  .admin-table {
+    font-size: 0.85rem;
+  }
+
+  .cart-table th,
+  .cart-table td,
+  .checkout-table th,
+  .checkout-table td,
+  .admin-table th,
+  .admin-table td {
+    padding: 12px 8px;
+  }
+
+  .cart-container {
+    padding: 25px 20px;
+  }
+
+  .quantity-input {
+    width: 60px;
+  }
+
+  .checkout-summary,
+  .checkout-form {
+    padding: 30px 20px;
+  }
+
+  .checkout-summary h3,
+  .checkout-form h3 {
+    font-size: 1.5rem;
+  }
+
+  .account-profile,
+  .account-orders,
+  .account-form {
+    padding: 30px 20px;
+  }
+
+  .account-profile h3,
+  .account-orders h3,
+  .account-form h3 {
+    font-size: 1.5rem;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .stat-card {
+    padding: 20px;
+  }
+
+  .product-management,
+  .orders-management {
+    padding: 25px 20px;
+  }
+
+  .admin-form {
+    padding: 25px 20px;
+  }
+
+  .table-img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer .social-links a {
+    display: inline-block;
+    margin: 5px 8px;
+  }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+  .navbar .logo a {
+    font-size: 1.5rem;
+  }
+
+  .navbar .nav-links {
+    gap: 8px;
+  }
+
+  .navbar .nav-links li a {
+    font-size: 0.85rem;
+    padding: 5px 10px;
+  }
+
+  .hero-section h1,
+  .shop-hero h1,
+  .cart-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section,
+  .shop-hero,
+  .cart-hero,
+  .checkout-hero,
+  .account-hero,
+  .admin-hero {
+    padding: 50px 15px;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    margin: 3px;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+    margin-bottom: 30px;
+  }
+
+  .category-card,
+  .product-card {
+    padding: 15px;
+  }
+
+  .category-card h3,
+  .product-card h3 {
+    font-size: 1rem;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+
+  .product-card .price {
+    font-size: 1.2rem;
+  }
+
+  .cart-table,
+  .checkout-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    padding: 10px 6px;
+    font-size: 0.8rem;
+  }
+
+  .cart-container {
+    padding: 20px 15px;
+    border-radius: 12px;
+  }
+
+  .cart-summary h3 {
+    font-size: 1.4rem;
+  }
+
+  .checkout-summary,
+  .checkout-form {
+    padding: 25px 15px;
+    border-radius: 12px;
+  }
+
+  .checkout-summary h3,
+  .checkout-form h3 {
+    font-size: 1.3rem;
+  }
+
+  .checkout-total {
+    font-size: 1.5rem;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+
+  .account-profile,
+  .account-orders {
+    padding: 25px 15px;
+  }
+
+  .account-profile p {
+    font-size: 1rem;
+  }
+
+  .stat-card h3 {
+    font-size: 2rem;
+  }
+
+  .stat-card p {
+    font-size: 0.85rem;
+  }
+
+  .admin-table {
+    display: block;
+    overflow-x: auto;
+    font-size: 0.75rem;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    padding: 8px 6px;
+  }
+
+  .table-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer {
+    padding: 25px 15px;
+    font-size: 0.9rem;
+  }
+
+  .footer .social-links a {
+    font-size: 0.9rem;
+    margin: 5px 6px;
+  }
+}
+
+/* Extra Small Devices (360px and below) */
+@media (max-width: 360px) {
+  .hero-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  .product-card img {
+    height: 140px;
+  }
+
+  .navbar .logo a {
+    font-size: 1.3rem;
+  }
+
+  .cart-table,
+  .checkout-table,
+  .admin-table {
+    font-size: 0.7rem;
+  }
+}
+
+/* Landscape Orientation Adjustments */
+@media (max-height: 600px) and (orientation: landscape) {
+  .hero-section,
+  .shop-hero,
+  .cart-hero,
+  .checkout-hero,
+  .account-hero,
+  .admin-hero {
+    padding: 40px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .navbar,
+  .footer,
+  .btn,
+  .admin-actions {
+    display: none;
+  }
+
+  body {
+    background: white;
+  }
+
+  .cart-container,
+  .checkout-summary,
+  .account-profile {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}
